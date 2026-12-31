@@ -1,0 +1,9 @@
+[
+    {
+        "sku": "P101",
+        "name": "Laptop",
+        "price": 45000.0,
+        "stock": 4,
+        "type": "Product"
+    }
+]
